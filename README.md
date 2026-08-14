@@ -2,13 +2,15 @@
 
 Développeur indépendant — [Solvek](https://solvek.fr), Noyon (60).
 
-Applications web sur-mesure, automatisation et audits de sécurité pour TPE et PME.
+L'outil que vous cherchez n'existe pas ? Je le crée.
 
-Je publie ici les outils que j'écris pour mon propre usage, quand ils peuvent servir à d'autres.
+Je travaille avec des TPE et PME sur l'ensemble de la chaîne : applications web et SaaS sur-mesure, automatisation, intégration IA, hardware et maintenance, formation. Et depuis peu, audits de sécurité web. Un seul interlocuteur, du premier échange à la mise en production.
 
-### Dépôts
+### Ce que je publie ici
 
-- **[insta-audit](https://github.com/Bigiboom/insta-audit)** — audit d'exposition d'un compte Instagram, sans authentification. Python.
+Les outils que j'écris pour mon propre usage, quand ils peuvent servir à d'autres.
+
+- **[insta-audit](https://github.com/Bigiboom/insta-audit)** — audit d'exposition d'un compte Instagram, sans authentification. Python, CI sur Linux, macOS et Windows.
 
 ### En ce moment
 
