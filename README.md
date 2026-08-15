@@ -1,10 +1,19 @@
-## sclabs
+```
+███████╗ ██████╗ ██╗    ██╗   ██╗███████╗██╗  ██╗
+██╔════╝██╔═══██╗██║    ██║   ██║██╔════╝██║ ██╔╝
+███████╗██║   ██║██║    ██║   ██║█████╗  █████╔╝
+╚════██║██║   ██║██║    ╚██╗ ██╔╝██╔══╝  ██╔═██╗
+███████║╚██████╔╝███████╗╚████╔╝ ███████╗██║  ██╗
+╚══════╝ ╚═════╝ ╚══════╝ ╚═══╝  ╚══════╝╚═╝  ╚═╝
+```
 
-Dev indépendant — [solvek.fr](https://solvek.fr) · Noyon (60)
+> Je préfère vérifier que croire.
 
-**Stack** — Python · JavaScript · React · Vite · Tailwind · Bash
+Sam — dev indépendant · [solvek.fr](https://solvek.fr) · Noyon (60)
 
-**Domaines** — applications web et SaaS · automatisation · intégration IA · hardware · sécurité web
+**Stack** — Python · JavaScript · React · Bash
+
+**Domaines** — web · SaaS · automatisation · intégration IA · sécurité web
 
 ### Dépôts
 
