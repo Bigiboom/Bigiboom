@@ -7,4 +7,3 @@
 ╚══════╝ ╚═════╝ ╚══════╝ ╚═══╝  ╚══════╝╚═╝  ╚═╝
 ```
 
-> Curieux par nature, patient par méthode.
